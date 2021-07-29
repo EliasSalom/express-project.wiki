@@ -1,10 +1,10 @@
 # Welcome to the express-project wiki!
 
-in this page you will know how to download the project and find any qustion
+On this page, you will know how to download the project and find any questions
 
-### Index
-- [Download the project]()
-- [Start]()
-- [Add featurse]()
+## Index
+- [installation](/)
+- [Database](/Database)
+- [Error]()
 - [Upload to the web]()
 
