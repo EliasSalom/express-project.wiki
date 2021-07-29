@@ -4,7 +4,7 @@ On this page, you will know how to download the project and find any questions
 
 ## Index
 - [installation](/)
-- [Database](/Database)
+- [Database](#DataBase)
 - [Error]()
 - [Upload to the web]()
 
